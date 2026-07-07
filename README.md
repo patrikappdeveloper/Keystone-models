@@ -29,6 +29,5 @@ Verifica sempre l'**md5** dopo il download (l'app lo fa automaticamente).
 
 ## Base & licenza
 
-Fine-tuning da **Qwen3-0.6B** e **Qwen3-1.7B** (base con licenza **Apache-2.0**). I pesi qui pubblicati
-sono derivati per l'uso nel gioco Keystone. ⚠️ *Da definire il file `LICENSE` definitivo prima della
-distribuzione pubblica ampia.*
+Fine-tuning da **Qwen3-0.6B** e **Qwen3-1.7B** (base **Apache-2.0**). I pesi qui pubblicati sono derivati
+per il gioco Keystone e rilasciati anch'essi sotto **Apache-2.0** — vedi [`LICENSE`](LICENSE) e [`NOTICE`](NOTICE).

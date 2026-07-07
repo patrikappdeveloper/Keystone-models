@@ -1,0 +1,12 @@
+Keystone — NPC LLM models
+Copyright 2026 patrikappdeveloper
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use these files except in compliance with the License.
+A copy of the License is provided in the LICENSE file.
+
+This product includes machine-learning models fine-tuned from Qwen3:
+  - Qwen3-0.6B
+  - Qwen3-1.7B
+developed by the Qwen team (Alibaba Cloud) and released under the
+Apache License, Version 2.0. Base models: https://huggingface.co/Qwen
