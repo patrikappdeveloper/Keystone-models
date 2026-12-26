@@ -1,33 +1,27 @@
 # Keystone — NPC LLM models
 
-Modelli linguistici **distillati** che danno personalità agli abitanti e ai consiglieri del
-city-builder **[Keystone]**. Il motore di gioco resta a regole deterministiche; l'LLM aggiunge
-solo la *voce* (consigliere, lettere del Mayor Inbox, notizie ticker, vicini che propongono/valutano).
-Il gioco è 100% giocabile anche con l'LLM disattivato.
+Modelli linguistici che danno personalità agli abitanti e ai consiglieri del city-builder **Keystone**.
+Il motore di gioco resta a regole deterministiche; il modello aggiunge solo la *voce* (consigliere, lettere
+al sindaco, notizie, vicini che propongono e valutano accordi).
 
-Formato: **GGUF** (quantizzazione Q5_K_M), eseguiti con [llama.cpp](https://github.com/ggerganov/llama.cpp).
-Vengono scaricati in-app dal menu impostazioni, scegliendo la taglia in base alla RAM del telefono.
+Formato: **GGUF** (quantizzazione Q5_K_M), eseguiti sul telefono con [llama.cpp](https://github.com/ggerganov/llama.cpp).
+Si scaricano dalle impostazioni del gioco. Ogni modello scrive in **una sola lingua**.
 
 ## Modelli — release [`models-v1`](../../releases/tag/models-v1)
 
-| id | modello | file | dimensione | md5 |
-|----|---------|------|-----------|-----|
-| `small` | 0.6B — veloce | `pmv2-npc-0p6b-q5.gguf` | ~444 MB | `783c4ffb4654f1033bc7aa3680afea89` |
-| `large` | 1.7B — qualità | `pmv2-npc-q5.gguf` | ~1.26 GB | `02588247176ee0b395614753e2f05605` |
+| lingua | modello | file | dimensione | md5 |
+|--------|---------|------|-----------|-----|
+| italiano | 0.8B | [`pmv2-npc-it-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-it-0p8b-q5.gguf) | 581 MB | `d5e0166aec442accd883448c9c702cfe` |
+| inglese | 0.6B | [`pmv2-npc-en-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-en-0p6b-q5.gguf) | 444 MB | `82bd030fae38be17bca8104d9db73a37` |
+| inglese | 1.7B | [`pmv2-npc-en-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-en-q5.gguf) | 1,26 GB | `b0a8c182fbbd8ee2e9f0a9b14e4a55f6` |
+| spagnolo | 0.6B | [`pmv2-npc-es-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-es-0p6b-q5.gguf) | 444 MB | `bd130660d4215e89624cf1b357abaf96` |
+| spagnolo | 1.7B | [`pmv2-npc-es-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-es-q5.gguf) | 1,26 GB | `76843de8cb81fd1f8bd669f217e6694c` |
+| francese | 0.6B | [`pmv2-npc-fr-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-fr-0p6b-q5.gguf) | 444 MB | `6e225b3d5f51e63a2a5a4bcc698b83d8` |
+| francese | 1.7B | [`pmv2-npc-fr-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-fr-q5.gguf) | 1,26 GB | `cb60fce015c3966a301e07bfec5431ea` |
 
-- **small** — leggero e rapido, consigliato per telefoni con **< 4 GB** di RAM.
-- **large** — qualità migliore, consigliato per telefoni **≥ 4 GB** di RAM.
-
-Lingua attuale: **italiano**. Altre lingue (inglese, poi es/fr/de) arriveranno come release separate.
-
-## Download diretto
-
-- https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-0p6b-q5.gguf
-- https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-q5.gguf
-
-Verifica sempre l'**md5** dopo il download (l'app lo fa automaticamente).
+L'app verifica l'**md5** dopo ogni download.
 
 ## Base & licenza
 
-Fine-tuning da **Qwen3-0.6B** e **Qwen3-1.7B** (base **Apache-2.0**). I pesi qui pubblicati sono derivati
-per il gioco Keystone e rilasciati anch'essi sotto **Apache-2.0** — vedi [`LICENSE`](LICENSE) e [`NOTICE`](NOTICE).
+Fine-tuning da **Qwen3.5-0.8B** (italiano) e da **Qwen3-0.6B** / **Qwen3-1.7B** (altre lingue), tutti **Apache-2.0**.
+I pesi qui pubblicati sono derivati per il gioco Keystone e rilasciati anch'essi sotto **Apache-2.0** — vedi [`LICENSE`](LICENSE) e [`NOTICE`](NOTICE).
