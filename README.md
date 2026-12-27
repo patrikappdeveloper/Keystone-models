@@ -15,6 +15,7 @@ Si scaricano dalle impostazioni del gioco. Ogni modello scrive in **una sola lin
 | inglese | 0.8B | [`pmv2-npc-en-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-en-0p8b-q5.gguf) | 581 MB | `c2e3840bcf8947f417a9b5b8faf89445` |
 | spagnolo | 0.8B | [`pmv2-npc-es-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-es-0p8b-q5.gguf) | 581 MB | `d6e1dd190f33da87e90aef7c902e367c` |
 | francese | 0.8B | [`pmv2-npc-fr-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-fr-0p8b-q5.gguf) | 581 MB | `b6217c4daeb30268844c475570dd7a5b` |
+| tedesco | 0.8B | [`pmv2-npc-de-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-de-0p8b-q5.gguf) | 581 MB | `ecfe97abc2228b10b0e55e4b881f81ee` |
 | inglese | 0.6B (precedente) | [`pmv2-npc-en-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-en-0p6b-q5.gguf) | 444 MB | `82bd030fae38be17bca8104d9db73a37` |
 | inglese | 1.7B (precedente) | [`pmv2-npc-en-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-en-q5.gguf) | 1,26 GB | `b0a8c182fbbd8ee2e9f0a9b14e4a55f6` |
 | spagnolo | 0.6B (precedente) | [`pmv2-npc-es-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-es-0p6b-q5.gguf) | 444 MB | `bd130660d4215e89624cf1b357abaf96` |
