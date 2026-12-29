@@ -16,16 +16,10 @@ Si scaricano dalle impostazioni del gioco. Ogni modello scrive in **una sola lin
 | spagnolo | 0.8B | [`pmv2-npc-es-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-es-0p8b-q5.gguf) | 581 MB | `d6e1dd190f33da87e90aef7c902e367c` |
 | francese | 0.8B | [`pmv2-npc-fr-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-fr-0p8b-q5.gguf) | 581 MB | `b6217c4daeb30268844c475570dd7a5b` |
 | tedesco | 0.8B | [`pmv2-npc-de-0p8b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-de-0p8b-q5.gguf) | 581 MB | `ecfe97abc2228b10b0e55e4b881f81ee` |
-| inglese | 0.6B (precedente) | [`pmv2-npc-en-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-en-0p6b-q5.gguf) | 444 MB | `82bd030fae38be17bca8104d9db73a37` |
-| inglese | 1.7B (precedente) | [`pmv2-npc-en-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-en-q5.gguf) | 1,26 GB | `b0a8c182fbbd8ee2e9f0a9b14e4a55f6` |
-| spagnolo | 0.6B (precedente) | [`pmv2-npc-es-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-es-0p6b-q5.gguf) | 444 MB | `bd130660d4215e89624cf1b357abaf96` |
-| spagnolo | 1.7B (precedente) | [`pmv2-npc-es-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-es-q5.gguf) | 1,26 GB | `76843de8cb81fd1f8bd669f217e6694c` |
-| francese | 0.6B (precedente) | [`pmv2-npc-fr-0p6b-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-fr-0p6b-q5.gguf) | 444 MB | `6e225b3d5f51e63a2a5a4bcc698b83d8` |
-| francese | 1.7B (precedente) | [`pmv2-npc-fr-q5.gguf`](https://github.com/patrikappdeveloper/Keystone-models/releases/download/models-v1/pmv2-npc-fr-q5.gguf) | 1,26 GB | `cb60fce015c3966a301e07bfec5431ea` |
 
 L'app verifica l'**md5** dopo ogni download.
 
 ## Base & licenza
 
-Fine-tuning da **Qwen3.5-0.8B** (modelli 0.8B) e da **Qwen3-0.6B** / **Qwen3-1.7B** (modelli precedenti), tutti **Apache-2.0**.
+Fine-tuning da **Qwen3.5-0.8B** (**Apache-2.0**).
 I pesi qui pubblicati sono derivati per il gioco Keystone e rilasciati anch'essi sotto **Apache-2.0** — vedi [`LICENSE`](LICENSE) e [`NOTICE`](NOTICE).
